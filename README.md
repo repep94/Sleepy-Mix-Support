@@ -2,6 +2,12 @@
 
 Welcome to Sleepy Mix support! 👋
 
+## 📚 Documentation
+
+- **[Privacy Policy](PRIVACY.md)** - How we handle your data (spoiler: we don't collect any!)
+- **[License Agreement (EULA)](LICENSE.md)** - Terms of use for the app
+- **[Sound Credits](CREDITS.md)** - Attribution for all audio content
+
 ## 🆘 Getting Help
 
 Having trouble with the app? We're here to help!
